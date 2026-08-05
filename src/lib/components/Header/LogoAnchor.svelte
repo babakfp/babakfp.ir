@@ -8,13 +8,14 @@
         children: Snippet
     } = $props()
 
-    const isHome = $derived(page.url.pathname === "/")
+    // @ts-expect-error
+    const isHome = $derived(page.url.pathname === "#/")
 </script>
 
 <svelte:element
     this={!isHome ? "a" : "div"}
     class="outline-inset flex items-center px-4 gap-2"
-    href={!isHome ? "/" : undefined}
+    href={!isHome ? "#/" : undefined}
     aria-label={!isHome ? "Go to home page" : undefined}
 >
     {@render children()}

@@ -32,7 +32,7 @@
             "group block outline-offset-8",
             { "lg:grid lg:grid-cols-12 lg:gap-6": isSingleRow },
         ]}
-        href="/portfolios/{slug}"
+        href="#/portfolios/{slug}"
     >
         <div
             class={["relative", { "lg:col-start-1 lg:col-end-8": isSingleRow }]}

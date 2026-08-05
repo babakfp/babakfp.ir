@@ -18,7 +18,7 @@
             <PostCard
                 title={post.frontmatter.title}
                 description={post.frontmatter.description}
-                href={post.href}
+                href="#{post.href}"
             />
         </li>
     {/each}

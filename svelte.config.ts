@@ -8,7 +8,15 @@ export default {
     // @ts-expect-error
     extensions: EXTENSIONS,
     kit: {
-        adapter: adapter(),
+        adapter: adapter({
+            fallback: "index.html",
+        }),
+        output: {
+            bundleStrategy: "inline",
+        },
+        router: {
+            type: "hash",
+        },
     },
     preprocess: [
         mdxPreprocess({

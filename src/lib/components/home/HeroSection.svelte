@@ -29,7 +29,7 @@
             >
                 Online resume
             </a>
-            <a class="btn" href="/portfolios">Portfolios</a>
+            <a class="btn" href="#/portfolios">Portfolios</a>
         </div>
         <div class="flex gap-2">
             <a
