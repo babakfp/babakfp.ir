@@ -4,10 +4,10 @@
     import { Toaster } from "svelte-hot-french-toast"
     import { LoadingBar } from "svelte-loading-bar"
     import Header from "#lib/components/Header/Index.svelte"
-    import iconDarkDev from "#lib/static/icon-dark-dev.svg"
-    import iconDark from "#lib/static/icon-dark.svg"
-    import iconLightDev from "#lib/static/icon-light-dev.svg"
-    import iconLight from "#lib/static/icon-light.svg"
+    import iconDarkDev from "#lib/assets/icon-dark-dev.svg"
+    import iconDark from "#lib/assets/icon-dark.svg"
+    import iconLightDev from "#lib/assets/icon-light-dev.svg"
+    import iconLight from "#lib/assets/icon-light.svg"
 
     let {
         children,
