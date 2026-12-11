@@ -8,7 +8,7 @@
         Svelte,
         TailwindCss,
         TypeScript,
-    } from "#lib/components/technology-logos"
+    } from "#lib/components/tool-logos"
     import frontendPortfolios from "#lib/portfolios/frontend.json"
 
     let { data } = $props()
