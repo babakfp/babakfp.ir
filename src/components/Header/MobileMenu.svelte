@@ -2,10 +2,7 @@
     import type { Component } from "svelte"
     import { OutClick } from "svelte-outclick"
     import { beforeNavigate } from "$app/navigation"
-    import {
-        isMainMenuOpen,
-        mainMenuItems,
-    } from "#/states/mainMenu.svelte.js"
+    import { isMainMenuOpen, mainMenuItems } from "#/states/mainMenu.svelte.js"
     import { focusTrap } from "#/utilities/focusTrap.js"
 
     beforeNavigate(() => (isMainMenuOpen.value = false))
