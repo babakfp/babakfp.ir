@@ -3,11 +3,11 @@
     import type { Snippet } from "svelte"
     import { Toaster } from "svelte-hot-french-toast"
     import { LoadingBar } from "svelte-loading-bar"
+    import IconDark from "#/assets/IconDark.svg"
+    import IconDarkDev from "#/assets/IconDarkDev.svg"
+    import IconLight from "#/assets/IconLight.svg"
+    import IconLightDev from "#/assets/IconLightDev.svg"
     import Header from "#/components/Header/Index.svelte"
-    import iconDarkDev from "#/assets/icon-dark-dev.svg"
-    import iconDark from "#/assets/icon-dark.svg"
-    import iconLightDev from "#/assets/icon-light-dev.svg"
-    import iconLight from "#/assets/icon-light.svg"
 
     let {
         children,
@@ -19,12 +19,12 @@
 <svelte:head>
     <link
         rel="icon"
-        href={import.meta.env.DEV ? iconLightDev : iconLight}
+        href={import.meta.env.DEV ? IconLightDev : IconLight}
         media="(prefers-color-scheme: dark)"
     />
     <link
         rel="icon"
-        href={import.meta.env.DEV ? iconDarkDev : iconDark}
+        href={import.meta.env.DEV ? IconDarkDev : IconDark}
         media="(prefers-color-scheme: light)"
     />
 </svelte:head>
