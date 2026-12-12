@@ -1,6 +1,6 @@
 <script>
-	import PlatformQuote from '#lib/markdown/components/PlatformQuote.svelte'
-	import GithubComment from './GithubComment.md'
+	import PlatformQuote from '#/markdown/components/PlatformQuote.svelte'
+	import GithubComment from './_GithubComment.md'
 </script>
 
 Hi

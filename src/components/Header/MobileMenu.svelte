@@ -5,8 +5,8 @@
     import {
         isMainMenuOpen,
         mainMenuItems,
-    } from "#lib/states/mainMenu.svelte.js"
-    import { focusTrap } from "#lib/utilities/focusTrap.js"
+    } from "#/states/mainMenu.svelte.js"
+    import { focusTrap } from "#/utilities/focusTrap.js"
 
     beforeNavigate(() => (isMainMenuOpen.value = false))
 </script>

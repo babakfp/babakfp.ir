@@ -1,7 +1,7 @@
 <script lang="ts">
     import type { ClassValue } from "svelte/elements"
-    import TocItem from "#lib/components/TocItem.svelte"
-    import type { Headings } from "#lib/utilities/getHeadings.js"
+    import TocItem from "#/components/TocItem.svelte"
+    import type { Headings } from "#/utilities/getHeadings.js"
 
     let {
         headings,

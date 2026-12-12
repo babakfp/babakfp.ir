@@ -1,8 +1,8 @@
 <script lang="ts">
     import IconEqualsRegular from "phosphor-icons-svelte/IconEqualsRegular.svelte"
     import IconXRegular from "phosphor-icons-svelte/IconXRegular.svelte"
-    import IconToggler from "#lib/components/IconToggler.svelte"
-    import { isMainMenuOpen } from "#lib/states/mainMenu.svelte.js"
+    import IconToggler from "#/components/IconToggler.svelte"
+    import { isMainMenuOpen } from "#/states/mainMenu.svelte.js"
 </script>
 
 <button

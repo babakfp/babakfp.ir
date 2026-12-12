@@ -6,12 +6,12 @@ update: 2025-12-08
 ---
 
 <script>
-	import Video from "#lib/markdown/components/Video.svelte"
-	import ShowMore from "#lib/markdown/components/ShowMore.svelte"
-	import PlatformQuote from "#lib/markdown/components/PlatformQuote.svelte"
-	import GithubComment from "./_lib/GithubComment.md"
-	import DevDotToArticle from "./_lib/DevDotToArticle.md"
-	import DevDotToArticleReply from "./_lib/DevDotToArticleReply.md"
+	import Video from "#/markdown/components/Video.svelte"
+	import ShowMore from "#/markdown/components/ShowMore.svelte"
+	import PlatformQuote from "#/markdown/components/PlatformQuote.svelte"
+	import GithubComment from "./_GithubComment.md"
+	import DevDotToArticle from "./_DevDotToArticle.md"
+	import DevDotToArticleReply from "./_DevDotToArticleReply.md"
 </script>
 
 Why I hate Svelte? What are the negatives of using Svelte? Should you learn Svelte? I'm going to answer them all.

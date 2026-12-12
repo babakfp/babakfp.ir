@@ -7,7 +7,7 @@
         Svelte,
         TailwindCss,
         TypeScript,
-    } from "#lib/components/tool-logos"
+    } from "#/components/tool-logos"
 
     let {
         slug,

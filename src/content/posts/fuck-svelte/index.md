@@ -6,8 +6,8 @@ update: 2025-12-08
 ---
 
 <script>
-    import YoutubeCommentReplyOne from "./_lib/YoutubeCommentReplyOne.md"
-    import YoutubeCommentReplyTwo from "./_lib/YoutubeCommentReplyTwo.md"
+    import YoutubeCommentReplyOne from "./_YoutubeCommentReplyOne.md"
+    import YoutubeCommentReplyTwo from "./_YoutubeCommentReplyTwo.md"
 </script>
 
 Read these too:

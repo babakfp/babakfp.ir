@@ -1,13 +1,13 @@
 <script lang="ts">
-    import "#lib/app.css"
+    import "#/app.css"
     import type { Snippet } from "svelte"
     import { Toaster } from "svelte-hot-french-toast"
     import { LoadingBar } from "svelte-loading-bar"
-    import Header from "#lib/components/Header/Index.svelte"
-    import iconDarkDev from "#lib/assets/icon-dark-dev.svg"
-    import iconDark from "#lib/assets/icon-dark.svg"
-    import iconLightDev from "#lib/assets/icon-light-dev.svg"
-    import iconLight from "#lib/assets/icon-light.svg"
+    import Header from "#/components/Header/Index.svelte"
+    import iconDarkDev from "#/assets/icon-dark-dev.svg"
+    import iconDark from "#/assets/icon-dark.svg"
+    import iconLightDev from "#/assets/icon-light-dev.svg"
+    import iconLight from "#/assets/icon-light.svg"
 
     let {
         children,

@@ -1,6 +1,6 @@
 <script lang="ts">
     import type { HTMLAnchorAttributes } from "svelte/elements"
-    import type { Headings } from "#lib/utilities/getHeadings.js"
+    import type { Headings } from "#/utilities/getHeadings.js"
 
     let {
         heading,
