@@ -4,8 +4,4 @@
     "files.associations": {
         "*.css": "tailwindcss"
     },
-    "search.exclude": {
-        "**/*.svg": true,
-        "**/Icon*.svelte": true
-    }
 }
